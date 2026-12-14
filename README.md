@@ -1,52 +1,49 @@
 # Product Analytics Dashboard
-**Project Overview**
 
-This project analyzes sample data from a fictional technology company to understand how users interact with its application.
+## 📊 Project Overview
 
-The goal is to use data to identify trends, measure product performance, and find opportunities to improve the user experience.
+This project analyzes user behavior, engagement, and subscription revenue for a fictional technology company. I used Microsoft Excel to organize data, calculate key metrics, and build a dashboard.
 
-**Project Goals**
-
-- Analyze user signups and activity.
-
-- Measure conversion rates.
-
-- Understand user engagement and retention.
-
-- Identify popular product features.
-
-- Create visual dashboards and business insights.
-
-**Tools & Technologies**
+## 🛠️ Tools Used
 
 - Microsoft Excel
+- PivotTables and PivotCharts
+- Data Analysis and Visualization
+- SQL (Planned)
 
-- SQL
+## 📈 Key Metrics
 
-- Data Analysis
+| Metric | Result |
+|---|---:|
+| Total Signups | 25 |
+| Paid Customers | 14 |
+| Conversion Rate | 56% |
+| Total Revenue | $220 |
+| Average Revenue per Customer | $15.71 |
 
-- Data Visualization
+## 🔍 Key Findings
 
-**Key Metrics**
+- Referral had the highest conversion rate at **75%**.
+- Google generated the most signups with **9 users**.
+- The Dashboard feature had the most activity with **27 recorded events**.
+- The company generated **$220 in subscription revenue**.
 
-- User Signups
+## 📷 Dashboard Preview
 
-- Conversion Rate
+![Product Analytics Dashboard](excel/screenshots/dashboard-preview.png)
 
-- Monthly Active Users (MAU)
+## 🎯 Project Goals
 
-- User Retention
+- Practice analyzing product data.
+- Learn how to use Excel for business analysis.
+- Understand user behavior and conversion rates.
+- Build skills in SQL and product analytics.
 
-- Feature Usage
+## 🚧 Project Status
 
-**Project Files**
-
-Project files, datasets, SQL queries, and dashboard screenshots will be added as the project develops.
-
-**Project Status**
-
-In Progress
-
-**What I Hope to Learn**
-
-Through this project, I want to develop practical experience analyzing product data, writing SQL queries, creating dashboards, and using data to make informed business decisions.
+- [x] Create sample datasets
+- [x] Analyze data using Excel
+- [x] Build an Excel dashboard
+- [x] Upload project files to GitHub
+- [ ] Complete SQL analysis
+- [ ] Expand product analytics insights
