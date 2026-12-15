@@ -30,7 +30,7 @@ This project analyzes user behavior, engagement, and subscription revenue for a 
 
 ## 📷 Dashboard Preview
 
-![Product Analytics Dashboard](excel/screenshots/dashboard-preview.png)
+![Product Analytics Dashboard](excel/dashboard-preview.png)
 
 ## 🎯 Project Goals
 
