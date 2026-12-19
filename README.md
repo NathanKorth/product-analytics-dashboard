@@ -1,52 +1,62 @@
-# Product Analytics Dashboard
+📊 Product Analytics Dashboard
 
-## 📊 Project Overview
+📈 Project Overview
 
-This project analyzes user behavior, engagement, and subscription revenue for a fictional technology company. I used Microsoft Excel to organize data, calculate key metrics, and build a dashboard.
+This project analyzes user behavior, engagement, and subscription revenue for a fictional technology company. I used Microsoft Excel and SQL to organize data, calculate key metrics, and build a dashboard.
 
-## 🛠️ Tools Used
+🛠️ Tools Used
 
-- Microsoft Excel
-- PivotTables and PivotCharts
-- Data Analysis and Visualization
-- SQL (Planned)
+Microsoft Excel
 
-## 📈 Key Metrics
+SQL (SQLite)
 
-| Metric | Result |
-|---|---:|
-| Total Signups | 25 |
-| Paid Customers | 14 |
-| Conversion Rate | 56% |
-| Total Revenue | $220 |
-| Average Revenue per Customer | $15.71 |
+DB Browser for SQLite
 
-## 🔍 Key Findings
+PivotTables and PivotCharts
 
-- Referral had the highest conversion rate at **75%**.
-- Google generated the most signups with **9 users**.
-- The Dashboard feature had the most activity with **27 recorded events**.
-- The company generated **$220 in subscription revenue**.
+Data Analysis and Visualization
 
-## 📷 Dashboard Preview
+GitHub
 
-![Product Analytics Dashboard](excel/dashboard-preview.png)
+📊 Key Metrics
 
-## 🎯 Project Goals
+Metric
 
-- Practice analyzing product data.
-- Learn how to use Excel for business analysis.
-- Understand user behavior and conversion rates.
-- Build skills in SQL and product analytics.
+Result
 
-## 🚧 Project Status
+Total Signups
 
-- [x] Create sample datasets
-- [x] Analyze data using Excel
-- [x] Build an Excel dashboard
-- [x] Upload project files to GitHub
-- [ ] Complete SQL analysis
-- [ ] Expand product analytics insights
+25
+
+Paid Customers
+
+14
+
+Conversion Rate
+
+56%
+
+Total Revenue
+
+$220
+
+Average Revenue per Customer
+
+$15.71
+
+🔍 Key Findings
+
+Referral had the highest conversion rate at 75%.
+
+Google generated the most signups with 9 users.
+
+The Dashboard feature had the most activity with 27 recorded events.
+
+The company generated $220 in subscription revenue.
+
+📷 Dashboard Preview
+
+
 
 💡 Business Insights
 
@@ -67,3 +77,47 @@ Focus on referral marketing because it has the highest conversion rate.
 Continue investing in Google marketing because its customers spend more on average.
 
 Explore ways to increase usage of the Analytics and Reports features.
+
+🎯 Project Goals
+
+Practice analyzing product data.
+
+Learn how to use Excel for business analysis.
+
+Understand user behavior and conversion rates.
+
+Build skills in SQL and product analytics.
+
+🚧 Project Status
+
+Create sample datasets
+
+Analyze data using Excel
+
+Build an Excel dashboard
+
+Upload project files to GitHub
+
+Complete SQL analysis
+
+Expand product analytics insights
+
+📁 Project Structure
+
+product-analytics-dashboard/
+│
+├── data/
+│   ├── users.csv
+│   ├── activity.csv
+│   └── revenue.csv
+│
+├── excel/
+│   ├── Product Analytic.xlsx
+│   └── dashboard-preview.png
+│
+├── sql/
+│   └── product_analysis.sql
+│
+└── README.md
+
+This project uses fictional sample data for learning and portfolio purposes.
