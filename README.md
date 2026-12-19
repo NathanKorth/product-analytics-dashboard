@@ -47,3 +47,23 @@ This project analyzes user behavior, engagement, and subscription revenue for a 
 - [x] Upload project files to GitHub
 - [ ] Complete SQL analysis
 - [ ] Expand product analytics insights
+
+💡 Business Insights
+
+Based on the analysis of the sample data, I found several important insights:
+
+Referral had the highest conversion rate: 75% of users from referrals became paying customers.
+
+Google customers spent the most: Google had the highest average revenue per paying customer at $18.
+
+Pro subscriptions generated the most revenue: Pro plans accounted for 72.7% of total revenue ($160).
+
+Dashboard was the most-used feature: It had 27 recorded activities, compared to 7 each for Analytics and Reports.
+
+📌 Recommendations
+
+Focus on referral marketing because it has the highest conversion rate.
+
+Continue investing in Google marketing because its customers spend more on average.
+
+Explore ways to increase usage of the Analytics and Reports features.
