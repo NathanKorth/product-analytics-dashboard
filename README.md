@@ -39,14 +39,6 @@ This project analyzes user behavior, engagement, and subscription revenue for a 
 - Understand user behavior and conversion rates.
 - Build skills in SQL and product analytics.
 
-## 🚧 Project Status
-
-- [x] Create sample datasets
-- [x] Analyze data using Excel
-- [x] Build an Excel dashboard
-- [x] Upload project files to GitHub
-- [ ] Complete SQL analysis
-- [ ] Expand product analytics insights
 
 💡 Business Insights
 
